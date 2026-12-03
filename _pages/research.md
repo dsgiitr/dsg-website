@@ -134,6 +134,17 @@ layout: splash
 
   <!-- TODO: Add 1 more ICLR paper/blogpost once authors share the link. -->
 
+  <!-- Paper 19 -->
+  <div class="research-card" data-conf="neurips">
+    <img src="{{ site.baseurl }}/assets/images/research/Rethinking_the_Effectiveness.png" alt="Paper 19">
+    <h3>Rethinking the Effectiveness of Contrastive Decoding in Mitigating Hallucinations in MLLMs</h3>
+    <p>An internal mechanistic analysis demonstrating that the benchmark improvements of contrastive decoding in MLLM arise from constrained sampling behavior rather than genuine hallucination suppression.</p>
+    <span class="conf-tag neurips">NeurIPS</span>
+    <div class="research-links">
+      <a href="https://arxiv.org/pdf/2607.25196v2" target="_blank">Paper</a>
+    </div>
+  </div>
+
   <!-- Paper 18 -->
   <div class="research-card" data-conf="icml">
     <img src="{{ site.baseurl }}/assets/images/research/Radial Suppression.png" alt="Paper 18">
