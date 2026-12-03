@@ -6,7 +6,7 @@ layout: single
 
 # Simardeep Singh
 
-<img src="{{ site.baseurl }}/assets/images/members/y24/simar_linkedin.jpeg" width="200" height="200" alt="Simardeep Singh">
+<img src="{{ site.baseurl }}/assets/images/members/y24/simar_linkedin.png" width="200" height="200" alt="Simardeep Singh">
 
 *Core Member, DSG IIT Roorkee*
 
@@ -24,5 +24,6 @@ layout: single
 
 Connect with me here:
 
+- [**Google Scholar**](https://scholar.google.com/citations?user=Z3cYFegAAAAJ&hl=en&authuser=1)
 - **LinkedIn**: [https://www.linkedin.com/in/simar7220/](https://www.linkedin.com/in/simar7220/)
 - **Email**: simariitr@gmail.com
