@@ -154,6 +154,10 @@ layout: splash
         <img src="{{ site.baseurl }}/assets/images/members/y24/jheelmaheshwari.png" alt="Jheel Maheshwari" onerror="this.onerror=null;this.src='{{ site.baseurl }}/assets/images/placeholder.jpeg';">
         <h3>Jheel Maheshwari</h3>
       </a>
+      <a href="{{ site.baseurl }}/members/simar/" class="member-card">
+        <img src="{{ site.baseurl }}/assets/images/members/y24/simar_linkedin.jpeg" alt="Simardeep Singh" onerror="this.onerror=null;this.src='{{ site.baseurl }}/assets/images/placeholder.jpeg';">
+        <h3>Simardeep Singh</h3>
+      </a>
       <a href="{{ site.baseurl }}/members/kaustubhsharma/" class="member-card">
         <img src="{{ site.baseurl }}/assets/images/members/y24/kaustubh.jpg" alt="Kaustubh Sharma" onerror="this.onerror=null;this.src='{{ site.baseurl }}/assets/images/placeholder.jpeg';">
         <h3>Kaustubh Sharma</h3>
